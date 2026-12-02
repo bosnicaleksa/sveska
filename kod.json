@@ -298,5 +298,17 @@
       }
     ],
     "createdAt": 1796219805398
+  },
+  {
+    "id": "1796219822009-xelwed",
+    "title": "Zadatak 27",
+    "note": "",
+    "files": [
+      {
+        "name": "Program.cs",
+        "path": "kod/1796219822009-xelwed/Program.cs"
+      }
+    ],
+    "createdAt": 1796219822009
   }
 ]
